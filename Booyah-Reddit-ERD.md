@@ -1,7 +1,7 @@
 Users
-* id
-* username
-* hashed_password
+* id 
+* username  
+* hashed_password 
 
 Posts
 * id 
@@ -19,8 +19,8 @@ Post Votes
 * id
 * post_id
 * user_id
-* upvote (boolean)
-* downvote (boolean)
+* upvote (bool)
+* downvote (bool)
 
 Comments Votes
 * id
