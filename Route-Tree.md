@@ -52,7 +52,7 @@
 * edit individual post (IF IT'S YOUR POST)
 
 ### GET /posts/new
-* page with form for creating suser information
+* page with form for creating user information
 
 ### GET /posts/:post/delete
 * page with confirm button to delete individual user
@@ -65,3 +65,14 @@
 
 ### DELETE /posts
 * action for delete route
+
+## Comments (prepend users/:user/posts/:post) (AUTHENTICATED ROUTES ONLY)
+
+### POST /comment/new
+*make a comment
+
+### POST /comment/edit
+*edit a comment
+
+### DELETEE /comment/delete
+*delete a comment
