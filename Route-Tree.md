@@ -25,7 +25,7 @@
 * all users
 
 ### GET /users/:user
-* individual user
+* displays all posts by individual user
 
 ### GET /users/:user/edit
 * page with form for editing user information
