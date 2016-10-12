@@ -27,6 +27,12 @@
 ### GET /users/:user
 * displays all posts by individual user
 
+### POST /users
+* puts user info into the database. this would be found on the sign up page.
+
+### PUT /users/:user
+* allows users to edit their information. this option found on a user show EJS page.
+
 ### GET /users/:user/edit
 * page with form for editing user information
 
